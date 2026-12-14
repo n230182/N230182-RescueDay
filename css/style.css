@@ -1,0 +1,587 @@
+/* GENERAL STYLING */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 120px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #30343b;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+h2 {
+    color: #174b35;
+    font-size: 30px;
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+h3 {
+    color: #34865b;
+}
+
+p {
+    margin-bottom: 12px;
+}
+
+
+/* HEADER */
+
+.header {
+    background-color: #ffffff;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+}
+
+.header .container {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 5px 25px;
+    min-height: 90px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+
+/* RESCUEDAY GRADIENT HEADING */
+
+.startup-name {
+    font-size: 34px;
+    margin: 0;
+    flex-shrink: 0;
+    color:rgb(0, 96, 30)
+}
+
+/* NAVIGATION */
+
+.nav-bar {
+    display: flex;
+    gap: 25px;
+    align-items: center;
+}
+
+.nav-bar a {
+    color: #000000;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+    font-size: 19px;
+    padding: 8px 5px;
+}
+
+.nav-bar a:hover {
+    color: #00662f;
+}
+
+
+/* LOGO */
+
+.header .logo {
+    width: 120px;
+    height: 100px;
+    object-fit: contain;
+    display: block;
+    flex-shrink: 0;
+}
+
+
+/* HERO BANNER */
+
+#tag {
+    width: 100%;
+    margin-top: 0;
+    padding: 0;
+}
+
+#tag img {
+    display: block;
+    width: 100%;
+    max-width: none;
+    height: 500px;
+    object-fit: cover;
+}
+
+
+/* ABOUT SECTION */
+
+#about {
+    padding: 50px 8%;
+    text-align: left;
+    scroll-margin-top: 100px;
+}
+
+#about h2,
+#about h3 {
+    text-align: left;
+}
+
+#about p {
+    max-width: 900px;
+    margin: 15px 0 25px;
+    color: #555e60;
+    font-size: 16px;
+    text-align: left;
+}
+
+#about h3 {
+    margin: 25px 0 10px;
+}
+
+#about ul {
+    display: block;
+    text-align: left;
+    margin-bottom: 25px;
+    padding-left: 25px;
+}
+
+#about li {
+    padding: 5px;
+}
+
+
+/* VISIT US */
+
+#yt {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 10px;
+    text-align: left;
+}
+
+#yt a {
+    color: #21865d;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+#yt a:hover {
+    text-decoration: underline;
+}
+
+#yt_logo {
+    width: 35px;
+    height: 25px;
+    object-fit: contain;
+}
+
+
+/* ANIMAL SECTION */
+
+#adopt {
+    background-color: #f2f4f3;
+    padding: 60px 6%;
+    text-align: center;
+    scroll-margin-top: 100px;
+}
+
+/* Only Adopt Me heading is centered */
+
+#adopt > h2 {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+#dogs,
+#cats,
+#other-animals {
+    margin-bottom: 45px;
+}
+
+#dogs h3,
+#cats h3,
+#other-animals h3 {
+    font-size: 25px;
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+
+/* ANIMAL CARD LAYOUTS */
+
+#dogs > div,
+#cats > div,
+#other-animals > div {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+
+/* Four dog cards */
+
+#dogs > div {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+
+/* ANIMAL CARDS */
+
+#dogs > div > div,
+#cats > div > div,
+#other-animals > div > div {
+    background-color: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    padding-bottom: 20px;
+    border: 1px solid #e0e4e1;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.07);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+#dogs > div > div:hover,
+#cats > div > div:hover,
+#other-animals > div > div:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.13);
+}
+
+#dogs img,
+#cats img,
+#other-animals img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+#dogs h4,
+#cats h4,
+#other-animals h4 {
+    color: #174b35;
+    font-size: 20px;
+    margin: 12px 0 5px;
+}
+
+#dogs p,
+#cats p,
+#other-animals p {
+    font-size: 14px;
+    color: #606a66;
+    padding: 0 12px;
+    margin-bottom: 7px;
+}
+
+
+/* ADOPTION BUTTONS */
+
+.adopt-btn {
+    background-color: #34865b;
+    color: #ffffff;
+    border: none;
+    padding: 10px 22px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+.adopt-btn:hover {
+    background-color: #174b35;
+}
+
+.care-status {
+    display: inline-block;
+    background-color: #e5ebe7;
+    color: #174b35 !important;
+    padding: 7px 15px !important;
+    border-radius: 5px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+
+/* DONATION AND ADOPTION FORMS */
+
+#donate,
+#adoption {
+    padding: 60px 20px;
+    text-align: center;
+    scroll-margin-top: 100px;
+}
+
+#donate {
+    background-color: #e9f1ec;
+}
+
+#adoption {
+    background-color: #f2f4f3;
+}
+
+
+/* Center only these two headings */
+
+#donate > h2,
+#adoption > h2 {
+    text-align: center;
+}
+
+#donate > p,
+#adoption > p {
+    color: #606a66;
+}
+
+
+/* FORM CONTAINERS */
+
+#donate form,
+#adoption form {
+    max-width: 550px;
+    margin: 25px auto 0;
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    border: 1px solid #e0e4e1;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    text-align: left;
+}
+
+
+/* FORM LABELS */
+
+#donate label,
+#adoption label {
+    display: block;
+    margin: 12px 0 5px;
+    font-weight: bold;
+    color: #174b35;
+}
+
+
+/* FORM INPUTS */
+
+#donate input,
+#donate textarea,
+#adoption input,
+#adoption textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #c5ccc7;
+    border-radius: 6px;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+}
+
+#donate textarea,
+#adoption textarea {
+    min-height: 90px;
+    resize: vertical;
+}
+
+
+/* INPUT FOCUS */
+
+#donate input:focus,
+#donate textarea:focus,
+#adoption input:focus,
+#adoption textarea:focus {
+    outline: none;
+    border-color: #34865b;
+    box-shadow: 0 0 5px rgba(52, 134, 91, 0.2);
+}
+
+
+/* READ-ONLY ANIMAL FIELDS */
+
+#animalName,
+#animalCategory {
+    background-color: #edf0ee;
+    cursor: not-allowed;
+}
+
+
+/* FORM BUTTONS */
+
+#donate button,
+#adoption button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 6px;
+    background-color: #34865b;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#donate button:hover,
+#adoption button:hover {
+    background-color: #174b35;
+}
+
+#adoptionMessage {
+    color: #174b35;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+
+/* FOOTER */
+
+#footer {
+    background-color: #30343b;
+    color: #ffffff;
+    padding: 40px 10% 15px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+#footer h2,
+#footer h3 {
+    color: #75d6a4;
+    margin-bottom: 12px;
+}
+
+#footer p {
+    color: #e0e5e1;
+}
+
+#footer-bottom {
+    grid-column: 1 / -1;
+    text-align: center;
+    margin-top: 10px;
+}
+
+#footer-bottom hr {
+    border: none;
+    border-top: 1px solid #69716c;
+    margin-bottom: 15px;
+}
+
+#footer-bottom p {
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+
+/* TABLETS */
+
+@media (max-width: 900px) {
+
+    #dogs > div {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    #cats > div,
+    #other-animals > div {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .container {
+        padding: 10px 15px;
+    }
+
+    .nav-bar {
+        gap: 15px;
+    }
+
+    #tag img {
+        height: 400px;
+    }
+
+}
+
+
+/* MOBILE PHONES */
+
+@media (max-width: 600px) {
+
+    .container {
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 10px;
+    }
+
+    .header .container {
+        padding: 5px 12px;
+        gap: 10px;
+    }
+
+    .startup-name {
+        font-size: 23px;
+    }
+
+    .header .logo {
+        width: 85px;
+        height: 75px;
+    }
+
+    .nav-bar {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        gap: 15px;
+        flex-wrap: wrap;
+        font-size: 13px;
+    }
+
+    #tag {
+        margin-top: 125px;
+    }
+
+    #tag img {
+        height: 250px;
+        object-fit: cover;
+    }
+
+    #about {
+        padding: 45px 7%;
+    }
+
+    #adopt {
+        padding: 45px 5%;
+    }
+
+    #dogs > div,
+    #cats > div,
+    #other-animals > div {
+        grid-template-columns: 1fr;
+    }
+
+    #dogs img,
+    #cats img,
+    #other-animals img {
+        height: 220px;
+    }
+
+    #donate form,
+    #adoption form {
+        padding: 20px;
+    }
+
+    #footer {
+        grid-template-columns: 1fr;
+        text-align: center;
+        padding: 35px 7% 15px;
+    }
+
+    #footer-bottom {
+        grid-column: 1;
+    }
+
+}
