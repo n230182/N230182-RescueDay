@@ -3,10 +3,205 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport"  content="width=device-width , initial-scale=1.0">
-        <title>AdoptPaw</title>
+        <title>RescueDay</title>
         <style rel="stylesheet" href="css/style.css"></style>
+        <script src="js/script.js" defer></script>
     </head>
-    <body>
+    <body id="top">
+        <header class="header">
+            <div class="container">
+                <h3 class="startup-name">RescueDay</h3>
+                <nav class="nav-bar">
+                    <a href="#about">About</a>
+                    <a href="#adopt">Adopt</a>
+                    <a href="#donate">Donate</a>
+                    <a href="#contact">Contact Us</a>
+                </nav>
+                <img src="images/logo.png" class="logo">
+            </div>
+        </header>
+        <main>
+            <section id="tag">
+                <h3 class="tagline">Adopt for a better World</h3>
+            </section>
+            <div id="about">
+                <h2>About Us</h2>
+                <p>We believe every animal deserves a life filled with love, care and dignity.
+                     Our mission is to rescue abandoned, 
+                     injured and homeless animals, provide 
+                     them with medical attention, food and shelter, and help them find loving forever homes. 
+                     From dogs and cats to cows, birds and other animals, 
+                     we strive to give every rescued life a second chance. Through responsible adoption, generous donations, 
+                     volunteering and community support, we work towards creating a safer and kinder world for animals. 
+                     Every adoption gives an animal a home, and every donation helps us save another life. Together, 
+                     we can make a difference, because every life matters.</p>
+                <h3>Our Responsibilities</h3>
+                <ul>
+                    <li>Rescue animals in need.</li>
+                    <li>Provide food and shelter.</li>
+                    <li>Arrange medical treatment.</li>
+                    <li>Find loving forever homes.</li>
+                    <li>Support animal welfare.</li>
+                </ul>
+                <div id="yt">
+                    <a href="https://www.youtube.com/@VyshnaviPati_9">Visit Us</a>
+                    <img id="yt_logo" src="images/yt.png">
+                </div>
+            </div>
+            <div id="adopt">
+                <h2>Adopt Me</h2>
+                <div id="dogs">
+                    <h3>Dogs</h3>
+                    <div>
+                        <div id="dog1">
+                            <img src="images/d1.png" alt="Simba" id="d1">
+                            <h4>Simba</h4>
+                            <p>Breed: Indie</p>
+                            <p>A happy, friendly dog recovering from a leg injury.</p>
+                        </div>
 
+                        <div id="dog2">
+                            <img src="images/d2.png" alt="Rudra" id="d2">
+                            <h4>Rudra</h4>
+                            <p>Breed: Beagle</p>
+                            <p>A playful dog rescued with a skin infection.</p>
+                        </div>
+
+                        <div id="dog3">
+                            <img src="images/d3.png" alt="Rocky" id="d3">
+                            <h4>Rocky</h4>
+                            <p>Breed: Indie</p>
+                            <p>A gentle dog recovering from weakness.</p>
+                        </div>
+
+                        <div id="dog4">
+                            <img src="images/d4.png" alt="Coco" id="d4">
+                            <h4>Coco</h4>
+                            <p>Breed: Indie</p>
+                            <p>A cheerful dog rescued with a paw injury.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="cats">
+                    <h3>Cats</h3>
+                    <div>
+                        <div id="cat1">
+                            <img src="images/c1.png" alt="Lalli" id="c1">
+                            <h4>Lalli</h4>
+                            <p>Breed: Indian</p>
+                            <p>A gentle cat recovering from an leg infection.</p>
+                        </div>
+
+                        <div id="cat2">
+                            <img src="images/c2.png" alt="Biyka" id="c2">
+                            <h4>Biyka</h4>
+                            <p>Breed: Domestic Shorthair</p>
+                            <p>A playful cat rescued with an injured paw.</p>
+                        </div>
+
+                        <div id="cat3">
+                            <img src="images/c3.png" alt="Bella" id="c3">
+                            <h4>Bella</h4>
+                            <p>Breed: Siamese</p>
+                            <p>A lovely cat recovering from malnutrition.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="other-animals">
+                    <h3>Other Animals</h3>
+                    <div>
+                        <div id="animal1">
+                            <img src="images/a1.png" alt="Buffalo" id="a1">
+                            <h4>Kulfi</h4>
+                            <p>Type: Bufallo</p>
+                            <p>Rescued from a roadside.</p>
+                        </div>
+
+                        <div id="animal2">
+                            <img src="images/a2.png" alt="Gauri the cow" id="a2">
+                            <h4>Gauri</h4>
+                            <p>Breed: Indian Cow</p>
+                            <p>A gentle cow rescued from neglect and recovering.</p>
+                        </div>
+
+                        <div id="animal3">
+                            <img src="images/a3.png" alt="Parrot" id="a3">
+                            <h4>Mitthu</h4>
+                            <p>Type: Parrot</p>
+                            <p>A rescued bird recovering from a wing injury.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div id="donate">
+                <h2>Support Our Mission</h2>
+                <p>Your contribution helps us rescue and care for animals in need.</p>
+
+                <form>
+                    <label for="name">Full Name:</label>
+                    <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+                    <label for="address">Address:</label>
+                    <textarea id="address" name="address" placeholder="Enter your address" required></textarea>
+
+                    <label for="mobile">Mobile Number:</label>
+                    <input type="tel" id="mobile" name="mobile" placeholder="Enter mobile number" pattern="[0-9]{10}" required>
+
+                    <button type="button" id="payBtn">Pay Now</button>
+                </form>
+            </div>
+            <div id="adoption">
+                <h2>Adoption Application</h2>
+                <p>Give a rescued animal a loving forever home!</p>
+
+                <form id="adoptionForm">
+
+                    <label for="animalName">Animal Name:</label>
+                    <input type="text" id="animalName" name="animalName" readonly required>
+
+                    <label for="animalCategory">Animal Category:</label>
+                    <input type="text" id="animalCategory" name="animalCategory" readonly required>
+
+                    <label for="adopterName">Your Name:</label>
+                    <input type="text" id="adopterName" name="adopterName"
+                        placeholder="Enter your name" required>
+
+                    <label for="adopterAddress">Your Address:</label>
+                    <textarea id="adopterAddress" name="adopterAddress"
+                            placeholder="Enter your address" required></textarea>
+
+                    <label for="adopterContact">Your Contact Number:</label>
+                    <input type="tel" id="adopterContact" name="adopterContact"
+                        placeholder="Enter your mobile number"
+                        pattern="[0-9]{10}" required>
+
+                    <button type="submit">Submit Application</button>
+
+                </form>
+
+                <p id="adoptionMessage"></p>
+            </div>
+            <footer id="footer">
+                <div id="footer-about">
+                    <h2>RescueDay</h2>
+                    <p>We rescue, care for and help animals find loving forever homes. Every life matters!</p>
+                </div>
+
+                <div id="footer-contact">
+                    <h3>Contact Us</h3>
+                    <p>Mobile: +91 98765 43210</p>
+                    <p>Email: rescueday@gmail.com</p>
+                    <p>Address: Nuzvid, Andhra Pradesh, India</p>
+                </div>
+
+                <div id="footer-bottom">
+                    <hr>
+                    <p>&copy; 2026 RescueDay. All Rights Reserved.</p>
+                    <p>Rescue. Care. Rehome. ❤️</p>
+                </div>
+            </footer>
+        </main>
     </body>
 </html>
